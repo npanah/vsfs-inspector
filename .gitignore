@@ -1,0 +1,9 @@
+*.o
+*.class
+*.tar
+*.tar.gz
+.DS_Store
+a.out
+statimg
+*.exe
+.vscode/
